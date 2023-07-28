@@ -166,5 +166,5 @@
  ### PM 13:10 각 app의 기능 순차 구현
   #### PM 14:27 main/templates/main/base.html을 기본 template로 삼고 다른 app에서 사용이 가능한가?
    - main/templates/main/index.html로 접근이 불가
-    - PM 14:36 baseGPT/urls에서 main을 지정하는 url의 코드가 잘 못 되어있었음
-    - 이후 main으로 접근하는 것은 가능했지만 index.html의 base.html을 참조하지 못함
+   - PM 14:36 baseGPT/urls에서 main을 지정하는 url의 코드가 잘못되어있었음
+   - 이후 main으로 접근하는 것은 가능했지만 index.html의 base.html을 참조하지 못함
